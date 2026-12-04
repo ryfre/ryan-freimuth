@@ -1,10 +1,10 @@
-# Ryan Freimuth · Portfolio
+﻿# Ryan Freimuth · Portfolio
 
 **My personal site: who I am, what I've built, and how to reach me. Built with React and Vite.**
 
-🔗 **Live site:** LIVE_URL
+🔗 **Live site:** https://ryan-freimuth.vercel.app
 
-![Portfolio home page with intro and projects](docs/screenshot.jpg)
+![Portfolio home page with intro and projects](docs/screenshot.png)
 
 ## Features
 
@@ -45,8 +45,8 @@ All the personal content is in `src/data/`. To add an email, LinkedIn, or résum
 Requires Node.js 20.19+.
 
 ```bash
-git clone https://github.com/ryfre/portfolio.git
-cd portfolio
+git clone https://github.com/ryfre/ryan-freimuth.git
+cd ryan-freimuth
 npm install
 npm run dev     # http://localhost:5175
 npm test

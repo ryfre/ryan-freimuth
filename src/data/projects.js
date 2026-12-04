@@ -37,7 +37,7 @@ export const projects = [
   },
   {
     slug: 'portfolio',
-    repo: 'portfolio',
+    repo: 'ryan-freimuth',
     title: 'This portfolio',
     tagline: 'A fast, accessible personal site',
     description:
@@ -50,7 +50,7 @@ export const projects = [
     tech: ['React', 'Vite', 'REST APIs'],
     image: null,
     live: null,
-    code: 'https://github.com/ryfre/portfolio',
+    code: 'https://github.com/ryfre/ryan-freimuth',
   },
 ]
 

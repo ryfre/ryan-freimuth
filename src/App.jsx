@@ -111,7 +111,7 @@ export default function App() {
         <div className="wrap">
           <p>
             © {year} {profile.name} · Built with React and Vite ·{' '}
-            <a href={`${githubUrl}/portfolio`}>Source code</a>
+            <a href={`${githubUrl}/ryan-freimuth`}>Source code</a>
           </p>
         </div>
       </footer>
